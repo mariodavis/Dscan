@@ -2,6 +2,9 @@
 
 DScan is a fast, visual network topology mapper and scanner built for self-hosted, open-source use. It streams discovery results to a dark terminal-inspired React UI so hosts appear on the graph immediately while fingerprinting and local CVE matching continue in the background.
 
+[![GitHub](https://img.shields.io/badge/GitHub-mariodavis%2FDscan-0f172a?logo=github)](https://github.com/mariodavis/Dscan)
+[![Live UI](https://img.shields.io/badge/Vercel-Live%20UI-000000?logo=vercel)](https://frontend-rose-two-htqky04wze.vercel.app)
+
 ![DScan prototype](docs/prototype.jpeg)
 
 ## What it does
