@@ -1,0 +1,19 @@
+[
+  {
+    "cve": "CVE-2020-15778",
+    "product": "openssh",
+    "version_prefix": "8.",
+    "severity": "high",
+    "score": 7.8,
+    "summary": "Example local index entry: OpenSSH scp command injection (version-matching is approximate).",
+    "reference": "https://nvd.nist.gov/vuln/detail/CVE-2020-15778"
+  },
+  {
+    "cve": "CVE-2021-44228",
+    "product": "apache",
+    "severity": "critical",
+    "score": 10.0,
+    "summary": "Example local index entry: Log4Shell indicator for Apache services (banner/CPE based, verify manually).",
+    "reference": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"
+  }
+]

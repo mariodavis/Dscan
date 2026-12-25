@@ -1,0 +1,28 @@
+# Rust
+dscan/target/
+**/*.rs.bk
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# DB/runtime
+*.db
+*.db-shm
+*.db-wal
+dscan/*.db
+dscan/*.db-shm
+dscan/*.db-wal
+
+# Env/logs
+.env
+.env.*
+!.env.example
+!/frontend/.env.example
+*.log
+/tmp/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
